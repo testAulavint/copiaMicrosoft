@@ -16,15 +16,67 @@ body {
 
 main {
   display: grid;
-  grid-template-columns: max-content auto;
+  grid-template-columns: min-content auto;
 }
 
 @font-face {
   font-family: "montserrat-regular";
   src: url(../assets/fonts/Montserrat/static/Montserrat-Regular.ttf);
 }
+.sidebar {
+  position: sticky;
+  left: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-left: 1rem;
+}
+.sidebar .sidebar__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  padding: 1rem 0;
+}
+.sidebar .sidebar--img {
+  border-radius: 100%;
+  width: 2rem;
+  border: 0.0625rem solid;
+  height: 2rem;
+  background-color: rgba(255, 255, 255, 0.288);
+  background-color: rgba(128, 128, 128, 0.356);
+  cursor: pointer;
+}
+.sidebar .sidebar--details {
+  font-family: "montserrat-regular";
+  font-size: 12px;
+  padding-left: 0.3125rem;
+}
+.sidebar .sidebar__list {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  height: 100%;
+  font-family: "montserrat-regular";
+  row-gap: 9px;
+}
+.sidebar .sidebar__list .sidebar__item {
+  padding: 8px;
+  border-radius: 7px;
+  font-size: 14px;
+  letter-spacing: 0.05rem;
+  display: flex;
+  column-gap: 10px;
+  cursor: pointer;
+}
+.sidebar .sidebar__list .image {
+  height: 1.1rem;
+  color: #606679;
+}
+
 .header {
   display: flex;
+  position: sticky;
+  top: 0;
 }
 .header .nav {
   width: 100%;
@@ -49,7 +101,6 @@ main {
 }
 .header .nav__item--icon {
   height: 1.1rem;
-  color: white;
   margin-left: 5px;
 }
 .header .nav__icon--question {

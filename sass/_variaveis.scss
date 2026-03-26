@@ -1,1 +1,4 @@
-$color--navbar:#046ccc;
+@use "base";
+
+$color--navbar: #046ccc;
+$font--primaria: "montserrat-regular";

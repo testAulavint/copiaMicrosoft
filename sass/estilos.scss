@@ -1,9 +1,13 @@
 @use "reset";
 @use "base";
 @use "variaveis";
+@use "sidebar";
+@use "mixin";
 
 .header {
   display: flex;
+  position: sticky;
+  top: 0;
   .nav {
     width: 100%;
     padding: 0.7rem 0.5rem;
@@ -16,7 +20,7 @@
     align-items: center;
     list-style: none;
     column-gap: 1rem;
-    font-family: "montserrat-regular";
+    font-family: variaveis.$font--primaria;
     font-weight: 590;
   }
   .nav__item {
@@ -27,7 +31,7 @@
   }
   .nav__item--icon {
     height: 1.1rem;
-    color: white;
+    
     margin-left: 5px;
   }
   .nav__icon--question {
@@ -35,10 +39,7 @@
     color: white;
   }
   .nav__item--perfil {
-    border-radius: 100%;
-    width: 1.7rem;
-    border: 0.0625rem solid;
-    height: 1.7rem;
-    background-color: rgba(255, 255, 255, 0.288);
+    @include mixin.display-arround;
   }
 }
+//SIDEBAR / MENU LATERAL
