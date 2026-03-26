@@ -1,0 +1,19 @@
+@use "reset";
+@use "base";
+
+
+.header {
+  display: flex;
+  .nav {
+    width: 100%;
+  }
+  .nav__list {
+    width: 100%;
+    display: flex;
+    list-style: none;
+    column-gap: 1rem;
+  }
+  .nav__list .nav__item:nth-child(2) {
+    margin-right: auto;
+  }
+}

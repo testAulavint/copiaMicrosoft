@@ -1,0 +1,16 @@
+html {
+  font-size: 100%;
+}
+body {
+  display: grid;
+  height: 100vh;
+  grid-template-rows: max-content auto;
+}
+main {
+  display: grid;
+  grid-template-columns: max-content auto;
+}
+@font-face {
+  font-family: "montserrat-regular";
+  src: url(assets/fonts/Montserrat/static/Montserrat-Regular.ttf);
+}
