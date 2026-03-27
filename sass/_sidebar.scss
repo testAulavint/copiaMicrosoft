@@ -67,6 +67,8 @@
     display: none;
   }
   .sidebar-reponsive {
+    position: static;
+    left: 0;
     width: 75px;
     display: flex;
     flex-direction: column;
