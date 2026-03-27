@@ -1,0 +1,10 @@
+<svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Linha 1 -->
+  <rect x="10" y="20" width="80" height="10" rx="5" fill="black"/>
+  
+  <!-- Linha 2 -->
+  <rect x="10" y="45" width="80" height="10" rx="5" fill="black"/>
+  
+  <!-- Linha 3 -->
+  <rect x="10" y="70" width="80" height="10" rx="5" fill="black"/>
+</svg>

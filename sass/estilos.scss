@@ -8,11 +8,14 @@
   display: flex;
   position: sticky;
   top: 0;
+
   .nav {
     width: 100%;
     padding: 0.7rem 0.5rem;
     background-color: variaveis.$color--navbar;
     color: antiquewhite;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
   .nav__list {
     width: 100%;
@@ -31,7 +34,7 @@
   }
   .nav__item--icon {
     height: 1.1rem;
-    
+
     margin-left: 5px;
   }
   .nav__icon--question {

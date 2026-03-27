@@ -1,3 +1,5 @@
+@use 'variaveis';
+
 html {
   font-size: 100%;
 }
@@ -9,6 +11,7 @@ body {
 main {
   display: grid;
   grid-template-columns: min-content auto;
+  background-color: variaveis.$back--color--primaria;
 }
 @font-face {
   font-family: "montserrat-regular";
