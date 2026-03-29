@@ -1,0 +1,92 @@
+@use "reset";
+@use "base";
+@use "variaveis";
+@use "mixin";
+
+.cabeçalho-geral-man {
+  display: flex;
+  flex-direction: column;
+  row-gap: 3rem;
+  margin: 3rem;
+}
+
+.cabecalho__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  width: 100%;
+  column-gap: 2rem;
+  padding-left: 3rem;
+  font-family: variaveis.$font--secundaria;
+}
+.cabecalho__list .cabecalho__item:first-child {
+  margin-right: auto;
+  font-weight: 500;
+  font-size: 25px;
+}
+.cabecalho__list .cabecalho__item:last-child {
+  margin-right: 100px;
+}
+.main-content {
+  height: 60rem;
+  margin: 0 2rem;
+  background-color: rgba(0, 0, 0, 0.267);
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+}
+.conteudo-icon {
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #94e4f477;
+  @include mixin.display-arround-NotColor(2rem);
+}
+.cabecalho__item {
+  align-items: center;
+  display: flex;
+  column-gap: 1rem;
+}
+.cabecalho__iconWindows {
+  height: 20px;
+}
+.cabecalho__iconKEY {
+  height: 20px;
+}
+.cabacalho--assinatura,
+.cabecalho--passaword {
+  font-size: 12px;
+}
+.first--content {
+  height: 4rem;
+  display: grid;
+  grid-template-columns: min-content 1fr max-content;
+  column-gap: 1rem;
+  font-family: variaveis.$font--secundaria;
+  background-color: #ebcdcb;
+  padding: 0 10px;
+  padding: 10px 0;
+  place-items: center;
+
+}
+.first__content--img {
+  height: 30px;
+  width: 30px;
+}
+.imagemDiv {
+  height: 100%;
+  width: 100%;
+  @include mixin.display-center;
+  margin-left:30px ;
+}
+.paragrafo-conteudo{
+    font-size: 13px;
+    justify-self: first baseline;
+}
+.btn-firstConteudo{
+    margin-right: 4rem;
+    border-radius: 7px;
+    padding: 0 25px;
+    border: 1px solid;
+    height: 30px;
+}

@@ -1,11 +1,11 @@
-@use 'variaveis';
+@use "variaveis";
 
 html {
   font-size: 100%;
 }
 body {
   display: grid;
-  height: 100vh;
+
   grid-template-rows: max-content auto;
 }
 main {

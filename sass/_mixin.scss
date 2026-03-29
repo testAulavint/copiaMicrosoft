@@ -8,3 +8,13 @@
 @mixin display-img($size: 1.1rem) {
   height: $size;
 }
+@mixin display-arround-NotColor($size: 1.7rem) {
+  border-radius: 100%;
+  width: $size;
+  height: $size;
+}
+@mixin display-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

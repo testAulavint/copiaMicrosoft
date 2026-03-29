@@ -3,11 +3,13 @@
 @use "variaveis";
 @use "sidebar";
 @use "mixin";
+@use 'principal';
 
 .header {
   display: flex;
   position: sticky;
   top: 0;
+  z-index: 1;
 
   .nav {
     width: 100%;
