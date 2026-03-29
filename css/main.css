@@ -51,7 +51,7 @@ main {
   cursor: pointer;
 }
 .sidebar .sidebar--details {
-  font-family: "montserrat-regular";
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   font-size: 12px;
   padding-left: 0.3125rem;
 }
@@ -60,7 +60,7 @@ main {
   flex-direction: column;
   list-style: none;
   height: 100%;
-  font-family: "montserrat-regular";
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
   row-gap: 9px;
 }
 .sidebar .sidebar__list .sidebar__item {
@@ -266,6 +266,189 @@ main {
   padding: 0 25px;
   border: 1px solid;
   height: 30px;
+}
+
+.secund__content {
+  height: auto;
+  display: grid;
+  grid-template-rows: min-content 1fr;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 13px;
+  background-color: #eeefeb;
+  -webkit-box-shadow: 1px 0px 13px -2px rgba(0, 0, 0, 0.35);
+  box-shadow: 1px 0px 13px -2px rgba(0, 0, 0, 0.35);
+}
+
+.secund__content--modifier {
+  display: grid;
+  align-items: center;
+  grid-template-columns: min-content 1fr max-content;
+  border-bottom: 1px solid;
+  border-color: rgba(0, 0, 0, 0.103);
+  padding: 10px 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.secund__content--modifier .imgAssinatura {
+  height: 20px;
+  margin: 0 0.5rem 0 1rem;
+}
+.secund__content--modifier .content__modifier--last {
+  margin-right: 3rem;
+}
+
+.secund__content--modifier:hover {
+  background-color: rgba(175, 170, 170, 0.103);
+}
+
+.secund__content--last {
+  display: grid;
+  grid-template-columns: 1fr min-content;
+}
+
+.secund__content--m2 {
+  display: grid;
+  grid-template-rows: max-content 1fr min-content;
+  padding-left: 4rem;
+}
+.secund__content--m2 span {
+  color: #a9641f;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-size: 18px;
+  font-weight: 500;
+}
+.secund__content--m2 button {
+  width: 200px;
+  height: 1.9rem;
+  background-color: #a9641f;
+  border-radius: 5px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  margin: 1rem 0;
+  cursor: pointer;
+}
+
+.imageMicrosoftSite {
+  width: 21rem;
+  margin: 1rem 0;
+  margin-left: 5rem;
+}
+
+.therd-contend {
+  height: auto;
+  -webkit-box-shadow: 1px 0px 13px -2px rgba(0, 0, 0, 0.35);
+  box-shadow: 1px 0px 13px -2px rgba(0, 0, 0, 0.35);
+  font-size: 13px;
+  background-color: #eeefeb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  display: grid;
+  grid-template-rows: min-content min-content 1fr;
+}
+.therd-contend .therd-contend__first {
+  display: grid;
+  grid-template-columns: min-content 1fr;
+  margin: 0.8rem 0;
+  flex-direction: row;
+  align-items: center;
+}
+.therd-contend .therd-contend__first .oneDriveImage {
+  height: 15px;
+  margin: 0 0.5rem 0 1rem;
+}
+
+.therd-contend__secund {
+  display: grid;
+  grid-template-columns: min-content 1fr max-content;
+  flex-direction: row;
+  align-items: center;
+  background-color: #ebcdcb;
+  padding: 0.8rem 0;
+}
+.therd-contend__secund .dangerImage {
+  height: 25px;
+  margin: 0 0.5rem 0 1rem;
+}
+.therd-contend__secund button {
+  width: 200px;
+  height: 2.3rem;
+  border-radius: 5px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  margin: 0 3rem 0 1rem;
+  cursor: pointer;
+  background-color: #056dcc;
+}
+
+.therd-contend__terceiro {
+  margin: 2.5rem 0;
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  flex-direction: column;
+  align-items: center;
+  column-gap: 3rem;
+}
+.therd-contend__terceiro .DivText-one {
+  margin-left: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.therd-contend__terceiro .DivText-one span {
+  font-size: 15px;
+  color: rgb(75, 74, 74);
+}
+.therd-contend__terceiro .DivText-one .contend__terceiro--textOne {
+  font-size: 29px;
+  color: #9b1224;
+  font-weight: 500;
+}
+.therd-contend__terceiro .DivText-one a {
+  text-decoration: none;
+  letter-spacing: 0.4px;
+  color: #056dcc;
+}
+.therd-contend__terceiro .therd-contend--last {
+  display: grid;
+  row-gap: 0.5rem;
+  margin-right: 4rem;
+}
+.therd-contend__terceiro .therd-contend--last .last-title {
+  color: #9b1224;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.therd-contend__terceiro .therd-contend--last .useTotal {
+  width: 100%;
+  height: 10px;
+  background-color: #056dcc;
+  border-radius: 6px;
+}
+.therd-contend__terceiro .therd-contend--last .OnedriveOutlook {
+  display: flex;
+  align-items: center;
+  color: rgb(75, 74, 74);
+  font-size: 12px;
+}
+.therd-contend__terceiro .therd-contend--last .OnedriveOutlook span:nth-child(2) {
+  margin-right: auto;
+}
+.therd-contend__terceiro .therd-contend--last .OneDrive {
+  width: 2%;
+  height: 10px;
+  background-color: #056dcc;
+  border-radius: 6px;
+  margin-right: 3px;
+}
+.therd-contend__terceiro .therd-contend--last .outlook {
+  border-radius: 6px;
+  width: 2%;
+  height: 10px;
+  background-color: #e4048c;
+  margin-right: 3px;
 }
 
 .header {
